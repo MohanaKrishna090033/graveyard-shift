@@ -9,7 +9,7 @@ Dec 19 update from the Windows side: `code/README.md` was refreshed for judges (
 ## 1. What this is
 
 - **Hackathon:** "Night Shift" by Sonar + Future AGI + WeMakeDevs. Hacking runs **Dec 17 00:01 IST → Dec 23 23:59 IST**. Our own target: **submit by Dec 23 18:00 IST**.
-- **Team:** `codeM85X7C`: Mohana Krishna. Advisor: Mokshit Sreeram.
+- **Team:** `codeM85X7C`: Mohana Krishna. Advisor and contributor: Mokshit Sreeram.
 - **Goal:** win **"Best use of both tools"** plus the **Best Morning Report** bonus.
 - **Project:** **Graveyard Shift**: "Fix fast. Prove slow." An overnight AI crew on **Omega** (Future AGI's agent framework) fixes SonarQube issues in an open-source repo while you sleep:
   - **Scout** reads SonarQube issues through **Sonar's MCP server** (read-only tools).
