@@ -24,8 +24,11 @@ The eight strategic improvements are the root-cause discovery, shared tests, int
 The additive offline evidence command builds a local receipt without changing historical run files:
 
 ```sh
-node bin/offline-evidence.js runs/2026-12-19T1623-shift/report-facts.json /tmp/graveyard-shift-receipt.json
+node bin/offline-evidence.js runs/2026-12-19T1623-shift/report-facts.json runs/2026-12-19T1623-shift/receipt.json
+node bin/offline-evidence.js --verify runs/2026-12-19T1623-shift/receipt.json runs/2026-12-19T1623-shift
 ```
+
+Keep the receipt beside the run's files. The verifier rejects a receipt saved anywhere else.
 
 The receipt includes recurring groups keyed by target, source revision, file, changed range, operator, location, and replacement; shared test evidence; 1/5/15-minute review queues; six independent tamper cases; precise saved-fact metrics; raw verification pointers; policy and provenance; and explicit historical limitations. `Timeout`, `Killed`, command failure, and zero-mutant outcomes remain separate. The dashboard exposes the same local metrics and a downloadable receipt. These are measured only from the files named in the receipt; they do not clear a historical hold or replace a full target gate.
 
